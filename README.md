@@ -66,7 +66,7 @@ VM / Appliance 镜像必须自己带齐启动链路，否则云厂商、QEMU、V
 本地的各个Layer Blob，直接推送到GHCR。
 
 
-# 问题
+# 部署方式
 
-(1) 系统更新的时候，无法像bootc upgrade那样增量拉取镜像层。
+(1) 采用elemental，导致系统更新的时候，无法像bootc upgrade那样增量拉取镜像层。
 
