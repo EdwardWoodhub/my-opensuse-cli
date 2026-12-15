@@ -19,7 +19,7 @@ RUN zypper --non-interactive ar -cf -p 90 https://download.opensuse.org/distribu
     zypper --non-interactive ar -cf -p 115 https://download.opensuse.org/repositories/openSUSE:/Factory/standard/ factory || true
 
 # 2. 自动信任导入 GPG 密钥并刷新源缓存
-RUN zypper lr -d && zypper --non-interactive --gpg-auto-import-keys refresh -vv
+#RUN zypper lr -d && zypper --non-interactive --gpg-auto-import-keys refresh -vv
 
 # 3. 安装核心软件，直接包含官方源最新版的 elemental-toolkit
 RUN ARCH=$(uname -m); \
