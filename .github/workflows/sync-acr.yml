@@ -10,7 +10,11 @@ on:
 jobs:
   sync-to-acr:
     if: ${{ github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success' }}
+    permissions:
+      packages: read
+      contents: write
     uses: EdwardWoodhub/.github/.github/workflows/sync-ghcr-to-acr_v2.yml@main
     with:
       oci_image_name: my-opensuse-cli-vm
+      update_latest_release: true
     secrets: inherit
